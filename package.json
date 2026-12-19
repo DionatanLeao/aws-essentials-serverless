@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "@aws-sdk/client-sns": "^3.1170.0",
-    "@aws-sdk/client-sqs": "^3.1170.0"
+    "@aws-sdk/client-sqs": "^3.1170.0",
+    "jwt-decode": "^4.0.0"
   }
 }
