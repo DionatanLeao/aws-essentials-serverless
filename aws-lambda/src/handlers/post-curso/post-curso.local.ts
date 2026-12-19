@@ -9,7 +9,7 @@ const call = async () => {
         }),
     } as unknown as APIGatewayEvent, 
     {} as Context
-  ;)
+  );
 };
 
 call().then((result) => console.log(result));
